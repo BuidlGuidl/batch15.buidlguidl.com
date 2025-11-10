@@ -73,7 +73,7 @@ const SmartdevProfilePage: NextPage = () => {
         <h2 className="text-2xl font-bold mb-4 text-gray-900 dark:text-white">My Web3 Journey</h2>
         <div className="space-y-4 text-gray-900 dark:text-gray-300">
           <p>
-            After completing SpeedRunEthereum and getting hands-on with Scaffold-ETH, I am excited to take my skills to
+            After completing Speedrun Ethereum and getting hands-on with Scaffold-ETH, I am excited to take my skills to
             the next level through BuidlGuidl!
           </p>
           <p>
